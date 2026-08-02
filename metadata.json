@@ -1,0 +1,6 @@
+{
+  "name": "Lola's Birthday Celebration",
+  "description": "A warm, elegant golden celebration website for Lola featuring an interactive cake, memory lane timeline, filtered photo gallery, guestbook messages, and music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
